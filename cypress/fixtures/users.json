@@ -1,0 +1,10 @@
+{
+  "valido": {
+    "email": "williamoliveiraferreira1@gmail.com",
+    "password": "Teste@123"
+  },
+  "senhaIncorreta": {
+    "email": "williamoliveiraferreira1@gmail.com",
+    "password": "Teste@1234"
+  }
+}

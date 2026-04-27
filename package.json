@@ -1,0 +1,13 @@
+{
+  "name": "teste",
+  "private": true,
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "cypress:run:web": "cypress run --spec \"cypress/e2e/web/**/*.cy.js\"",
+    "cypress:run:api": "cypress run --spec \"cypress/e2e/api/**/*.cy.js\""
+  },
+  "devDependencies": {
+    "cypress": "^14.0.0"
+  }
+}
